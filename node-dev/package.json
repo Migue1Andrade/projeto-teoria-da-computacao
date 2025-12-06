@@ -1,0 +1,13 @@
+{
+  "name": "node-dev",
+  "version": "1.0.0",
+  "description": "Projeto teoria da computação",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["algorithms", "nodejs", "sort", "search", "teoria-da-computacao"],
+  "author": "",
+  "license": "MIT"
+}
